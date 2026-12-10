@@ -106,7 +106,7 @@ jobs:
         export STCUNIT_KEEP_LOGS=1
         export STCUNIT_BACKTRACE
         
-        ctest -V \
+        stdbuf -o 0 -e 0 ctest -V \
             --tests-regex '^test_.*' \
             --build-config ${{ matrix.build_type }} \
             --output-on-failure \
