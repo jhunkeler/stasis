@@ -67,7 +67,7 @@ TEST_SUITE(__FILE__) {
         fprintf(stderr, "cannot run docker\n");
         exit(STASIS_TEST_SUITE_SKIP);
     }
-    const unit_test tests[] = {
+    const TEST_UNIT_FN tests[] = {
         TEST_UNIT_REPR(docker_capable),
         TEST_UNIT_REPR(docker_exec),
         TEST_UNIT_REPR(docker_build_and_script_and_save),

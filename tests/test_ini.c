@@ -228,7 +228,7 @@ TEST_UNIT(ini_getall) {
 }
 
 TEST_SUITE(__FILE__) {
-    const unit_test tests[] = {
+    const TEST_UNIT_FN tests[] = {
         TEST_UNIT_REPR(ini_open_empty),
         TEST_UNIT_REPR(ini_open),
         TEST_UNIT_REPR(ini_section_search),

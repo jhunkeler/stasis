@@ -45,7 +45,7 @@ TEST_UNIT(tests) {
 }
 
 TEST_SUITE(__FILE__) {
-    const unit_test tests[] = {
+    const TEST_UNIT_FN tests[] = {
         TEST_UNIT_REPR(tests),
     };
     TEST_SUITE_RUN(tests);

@@ -277,7 +277,7 @@ TEST_SUITE(__FILE__) {
     strlist_append(&globals.conda_packages, "conda-build");
     delivery_conda_enable(&ctx);
 
-    const unit_test tests[] = {
+    const TEST_UNIT_FN tests[] = {
         TEST_UNIT_REPR(micromamba),
         TEST_UNIT_REPR(conda_installation),
         TEST_UNIT_REPR(conda_activate),

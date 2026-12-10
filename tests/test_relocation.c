@@ -54,7 +54,7 @@ TEST_UNIT(file_replace_text) {
 }
 
 TEST_SUITE(__FILE__) {
-    const unit_test tests[] = {
+    const TEST_UNIT_FN tests[] = {
         TEST_UNIT_REPR(replace_text),
         TEST_UNIT_REPR(file_replace_text),
     };

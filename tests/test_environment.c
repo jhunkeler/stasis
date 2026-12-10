@@ -1,7 +1,5 @@
 #include "testing.h"
 
-
-
 TEST_UNIT(runtime_copy) {
     RuntimeEnv *env = runtime_copy(environ);
     TEST_ASSERT(env->data != environ, "copied array is not unique");
@@ -83,7 +81,7 @@ TEST_UNIT(runtime) {
 }
 
 TEST_SUITE(__FILE__) {
-    const unit_test tests[] = {
+    const TEST_UNIT_FN tests[] = {
         TEST_UNIT_REPR(runtime_copy),
         TEST_UNIT_REPR(runtime_copy_empty),
         TEST_UNIT_REPR(runtime),

@@ -91,7 +91,7 @@ TEST_UNIT(recipe_clone) {
 }
 
 TEST_SUITE(__FILE__) {
-    const unit_test tests[] = {
+    const TEST_UNIT_FN tests[] = {
         TEST_UNIT_REPR(recipe_clone),
     };
     TEST_SUITE_RUN(tests);

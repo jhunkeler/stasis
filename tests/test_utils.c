@@ -523,7 +523,7 @@ TEST_UNIT(is_file_compressed) {
 
 
 TEST_SUITE(__FILE__) {
-    const unit_test tests[] = {
+    const TEST_UNIT_FN tests[] = {
             TEST_UNIT_REPR(listdir),
             TEST_UNIT_REPR(redact_sensitive),
             TEST_UNIT_REPR(fix_tox_conf),

@@ -179,7 +179,7 @@ TEST_UNIT(mp_fail_fast) {
             result.total_unused++;
         }
     }
-    TEST_MSG(stdout, NULL, NULL, "\ntotal_status_fail = %d\ntotal_status_success = %d\ntotal_signaled = %d\ntotal_unused = %d",
+    fprintf(stdout, "\ntotal_status_fail = %d\ntotal_status_success = %d\ntotal_signaled = %d\ntotal_unused = %d\n",
             result.total_status_fail, result.total_status_success, result.total_signaled, result.total_unused);
     TEST_ASSERT(result.total_status_fail, "Should have failures");
     TEST_ASSERT(result.total_status_success, "Should have successes");
@@ -262,7 +262,7 @@ TEST_UNIT(mp_stop_continue) {
 }
 
 TEST_SUITE(__FILE__) {
-    const unit_test tests[] = {
+    const TEST_UNIT_FN tests[] = {
         TEST_UNIT_REPR(mp_pool_init),
         TEST_UNIT_REPR(mp_task),
         TEST_UNIT_REPR(mp_pool_join),

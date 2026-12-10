@@ -90,7 +90,7 @@ TEST_UNIT(junitxml_testsuite_read_error) {
 }
 
 TEST_SUITE(__FILE__) {
-    const unit_test tests[] = {
+    const TEST_UNIT_FN tests[] = {
         TEST_UNIT_REPR(junitxml_testsuite_read),
         TEST_UNIT_REPR(junitxml_testsuite_read_error),
     };

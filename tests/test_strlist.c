@@ -672,7 +672,7 @@ TEST_UNIT(strlist_item_as_long_double) {
 }
 
 TEST_SUITE(__FILE__) {
-    const unit_test tests[] = {
+    const TEST_UNIT_FN tests[] = {
         TEST_UNIT_REPR(strlist_appendf),
         TEST_UNIT_REPR(strlist_init),
         TEST_UNIT_REPR(strlist_free),

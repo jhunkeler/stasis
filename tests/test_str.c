@@ -412,7 +412,7 @@ TEST_UNIT(isempty) {
 }
 
 TEST_SUITE(__FILE__) {
-    const unit_test tests[] = {
+    const TEST_UNIT_FN tests[] = {
             TEST_UNIT_REPR(to_short_version),
             TEST_UNIT_REPR(tolower_s),
             TEST_UNIT_REPR(isdigit_s),

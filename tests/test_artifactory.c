@@ -120,7 +120,7 @@ TEST_SUITE(__FILE__) {
     if (jfrog_cli_rt_ping(&gauth)) {
         not_configured = true;
     }
-    const unit_test tests[] = {
+    const TEST_UNIT_FN tests[] = {
         TEST_UNIT_REPR(jfrog_cli_rt_ping),
         TEST_UNIT_REPR(jfrog_cli_rt_build_collect_publish),
         TEST_UNIT_REPR(jfrog_cli_rt_upload),

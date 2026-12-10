@@ -67,7 +67,7 @@ TEST_UNIT(envctl_register) {
 }
 
 TEST_SUITE(__FILE__) {
-    const unit_test tests[] = {
+    const TEST_UNIT_FN tests[] = {
         TEST_UNIT_REPR(envctl_init),
         TEST_UNIT_REPR(envctl_register),
     };

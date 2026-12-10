@@ -137,7 +137,7 @@ TEST_UNIT(tpl_register_func) {
 }
 
 TEST_SUITE(__FILE__) {
-    const unit_test tests[] = {
+    const TEST_UNIT_FN tests[] = {
         TEST_UNIT_REPR(tpl_workflow),
         TEST_UNIT_REPR(tpl_register_func),
         TEST_UNIT_REPR(tpl_register),

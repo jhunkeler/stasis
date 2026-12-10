@@ -55,7 +55,7 @@ TEST_UNIT(download) {
 }
 
 TEST_SUITE(__FILE__) {
-    const unit_test tests[] = {
+    const TEST_UNIT_FN tests[] = {
         TEST_UNIT_REPR(download),
     };
     TEST_SUITE_RUN(tests);
