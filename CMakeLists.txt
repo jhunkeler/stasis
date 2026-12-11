@@ -74,6 +74,7 @@ option(TESTS_RT ON)
 
 # Toggle testing
 option(TESTS OFF)
+
 message(CHECK_START "Run unit tests")
 if (TESTS)
 	message(CHECK_PASS "yes")
@@ -83,6 +84,17 @@ if (TESTS)
 	option(TESTS_VERBOSE OFF)
 	if (TESTS_VERBOSE)
 		message(CHECK_PASS "yes")
+	else()
+		message(CHECK_PASS "no")
+	endif()
+
+	# Toggle testing with libbacktrace
+	message(CHECK_START "Tests use libbacktrace")
+	option(TESTS_USE_LIBBACKTRACE OFF)
+	if (TESTS_USE_LIBBACKTRACE)
+		message(CHECK_PASS "yes")
+		add_compile_definitions(STCUNIT__BT_USE_LIBBACKTRACE)
+		link_libraries(backtrace)
 	else()
 		message(CHECK_PASS "no")
 	endif()

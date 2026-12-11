@@ -49,6 +49,7 @@ jobs:
       if: matrix.os == 'ubuntu-latest'
       run: >
         sudo apt install -y
+        libbacktrace-dev
         libcurl4-openssl-dev
         libxml2-dev
         libxml2-utils
@@ -66,7 +67,7 @@ jobs:
       run: |
         if [[ "${{ matrix.asan }}" == "OFF" ]]; then
             # Check for buffer overflows
-            export CFLAGS="-D_FORTIFY_SOURCE=3 -fstack-protector-strong -O3"
+            export CFLAGS="$CFLAGS -D_FORTIFY_SOURCE=3 -fstack-protector-strong -O3"
         fi
         
         TESTS_RT_CMAKE_OPTIONS="-DCMAKE_C_COMPILER=${{ matrix.c_compiler }} \
@@ -75,6 +76,7 @@ jobs:
             -DTESTS=ON \
             -DTESTS_RT=ON \
             -DTESTS_VERBOSE=ON \
+            -DTESTS_USE_LIBBACKTRACE=YES \
             -DDEBUG_MESSAGES=ON"
         echo "TESTS_RT_CMAKE_OPTIONS=$TESTS_RT_CMAKE_OPTIONS" >> $GITHUB_ENV
         
