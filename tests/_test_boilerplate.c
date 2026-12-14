@@ -26,11 +26,11 @@ TEST_UNIT(NAME) {
 */
 
 TEST_SUITE(__FILE__) {
-    const unit_test tests[] = {
+    const TEST_UNIT_FN tests[] = {
         TEST_UNIT_REPR(NAME),
     };
     //TEST_SUITE_SET_FIXTURE_SETUP(setup);
     //TEST_SUITE_SET_FIXTURE_TEARDOWN(teardown);
     TEST_SUITE_RUN(tests);
-    TEST_SUITE_RETURN();
+    TEST_SUITE_RETURN
 }
